@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="615.0" prefWidth="846.0" style="-fx-background-color: #0E4C92;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.FinanceOfficer_DeleteNoticeController">
+   <children>
+      <Button fx:id="logOutButton" layoutX="767.0" layoutY="25.0" mnemonicParsing="false" onAction="#logOutOnClickButton" text="LogOut" />
+      <Button fx:id="backButton" layoutX="20.0" layoutY="25.0" mnemonicParsing="false" onAction="#backOnClickButton" text="Back" />
+      <Label layoutX="351.0" layoutY="128.0" prefHeight="36.0" prefWidth="163.0" text="Delete Notice" textFill="#1e0505">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <TableView layoutX="207.0" layoutY="237.0" prefHeight="300.0" prefWidth="498.0" />
+      <Button fx:id="deleteButton" layoutX="416.0" layoutY="567.0" mnemonicParsing="false" onAction="#deleteOnClickButton" text="Delete" />
+      <CheckBox layoutX="164.0" layoutY="266.0" mnemonicParsing="false" prefHeight="18.0" prefWidth="6.0" />
+      <CheckBox layoutX="164.0" layoutY="387.0" mnemonicParsing="false" prefHeight="18.0" prefWidth="6.0" />
+      <CheckBox layoutX="164.0" layoutY="452.0" mnemonicParsing="false" prefHeight="18.0" prefWidth="6.0" />
+      <CheckBox layoutX="164.0" layoutY="326.0" mnemonicParsing="false" prefHeight="18.0" prefWidth="6.0" />
+      <CheckBox layoutX="164.0" layoutY="508.0" mnemonicParsing="false" prefHeight="18.0" prefWidth="6.0" />
+      <Label layoutX="369.0" layoutY="186.0" prefHeight="36.0" prefWidth="128.0" text="Notice Board" textFill="#1b0606">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

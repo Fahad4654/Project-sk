@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="615.0" prefWidth="846.0" style="-fx-background-color: #0E4C92;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.FinanceOfficer_HomePageController">
+   <children>
+      <Label layoutX="370.0" layoutY="51.0" prefHeight="36.0" prefWidth="170.0" text="Finance Officer" textFill="WHITE">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <MenuButton fx:id="paymentButton" layoutX="685.0" layoutY="195.0" mnemonicParsing="false" text="Payment">
+         <items>
+            <MenuItem fx:id="checkPaymentButton" mnemonicParsing="false" onAction="#checkPaymentOnClickButton" text="Check Payment" />
+            <MenuItem fx:id="generatePaymentButton" mnemonicParsing="false" onAction="#generatePaymentOnClickButton" text="Generate Payment" />
+         </items>
+      </MenuButton>
+      <MenuButton fx:id="profileButton" layoutX="78.0" layoutY="269.0" mnemonicParsing="false" text="Salary">
+         <items>
+            <MenuItem fx:id="checkSalaryButton" mnemonicParsing="false" onAction="#checkSalaryOnClickButton" text="Check Salary" />
+            <MenuItem fx:id="updateSalaryButton" mnemonicParsing="false" onAction="#updateSalaryOnClickButton" text="Update Salary" />
+         </items>
+      </MenuButton>
+      <Button fx:id="logOutButton" layoutX="767.0" layoutY="25.0" mnemonicParsing="false" onAction="#logOutOnClickButton" text="LogOut" />
+      <MenuButton fx:id="noticeButton1" layoutX="691.0" layoutY="269.0" mnemonicParsing="false" text="Notice">
+         <items>
+            <MenuItem fx:id="postNoticeButton" mnemonicParsing="false" onAction="#postNoticeOnClickButton" text="Post Notice" />
+            <MenuItem fx:id="deleteNoticeButton" mnemonicParsing="false" onAction="#deleteNoticeOnClickButton" text="Delete Notice" />
+            <MenuItem fx:id="editNoticeButton" mnemonicParsing="false" onAction="#editNoticeOnClickButtonButton" text="Edit Notice" />
+            <MenuItem fx:id="viewNoticeButton" mnemonicParsing="false" onAction="#viewNoticeOnClickButton" text="View Notice" />
+         </items>
+      </MenuButton>
+      <Button fx:id="monthlyStatementButton" layoutX="57.0" layoutY="128.0" mnemonicParsing="false" onAction="#monthlyStatementOnClickButton" text="Monthly Statement" />
+      <Button fx:id="complaintButton" layoutX="74.0" layoutY="195.0" mnemonicParsing="false" onAction="#complaintOnClickButton" text="Complaint" />
+      <Button fx:id="leaveApplicationButton" layoutX="670.0" layoutY="134.0" mnemonicParsing="false" onAction="#leaveApplicationOnClickButton" text="Leave Application" />
+      <Button fx:id="takeBillButton3" layoutX="80.0" layoutY="339.0" mnemonicParsing="false" onAction="#takeBillOnClickButton" text="Take Bill" />
+      <Button fx:id="payBillButton" layoutX="698.0" layoutY="339.0" mnemonicParsing="false" onAction="#payBillOnClickButton" text="Pay Bill" />
+   </children>
+</AnchorPane>

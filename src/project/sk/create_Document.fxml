@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="615.0" prefWidth="846.0" style="-fx-background-color: #0E4C92;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.Create_DocumentController">
+   <children>
+      <Button fx:id="logOutButton" layoutX="767.0" layoutY="25.0" mnemonicParsing="false" onAction="#logOutOnClickButton" text="LogOut" />
+      <Button fx:id="backButton" layoutX="20.0" layoutY="25.0" mnemonicParsing="false" onAction="#backOnClickButton" text="Back" />
+      <Label layoutX="323.0" layoutY="79.0" prefHeight="36.0" prefWidth="199.0" text="Create Document">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="56.0" layoutY="193.0" prefHeight="30.0" prefWidth="171.0" text="Write Your Notice.." textFill="#130404">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="createButton" layoutX="149.0" layoutY="537.0" mnemonicParsing="false" onAction="#createOnClickButton" text="Create" />
+      <TableView layoutX="423.0" layoutY="234.0" prefHeight="355.0" prefWidth="398.0" />
+      <Label layoutX="557.0" layoutY="190.0" prefHeight="36.0" prefWidth="171.0" text="Document Board" textFill="#000302">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TextArea layoutX="56.0" layoutY="234.0" prefHeight="266.0" prefWidth="293.0" />
+   </children>
+</AnchorPane>

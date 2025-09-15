@@ -1,0 +1,7 @@
+1234,Maisha,Student
+2345,Chandan,Faculty
+3456,Farzana,Clerk
+4567,Fahad,Head of Department
+5678,Tanmoy,Registrar
+6789,Baishnab,Finance Officer
+7890,Paul,Director General

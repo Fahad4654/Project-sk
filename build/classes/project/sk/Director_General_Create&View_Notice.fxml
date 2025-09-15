@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="textArea" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="435.0" prefWidth="743.0" style="-fx-background-color: #add8e6;" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label layoutX="248.0" layoutY="38.0" text="View Application">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="applicationTextArea" layoutX="85.0" layoutY="96.0" prefHeight="232.0" prefWidth="562.0" promptText="application" />
+      <Button fx:id="logoutButton" layoutX="605.0" layoutY="37.0" mnemonicParsing="false" text="logout" />
+      <Button fx:id="previousButton" layoutX="73.0" layoutY="50.0" mnemonicParsing="false" text="Previous" />
+      <Label layoutX="456.0" layoutY="96.0" />
+      <ToggleButton fx:id="approveToggleButton" layoutX="90.0" layoutY="345.0" mnemonicParsing="false" text="Approve">
+         <toggleGroup>
+            <ToggleGroup fx:id="buttons" />
+         </toggleGroup>
+      </ToggleButton>
+      <ToggleButton fx:id="declineToggleButton" layoutX="206.0" layoutY="345.0" mnemonicParsing="false" text="Decline" toggleGroup="$buttons" />
+   </children>
+</AnchorPane>

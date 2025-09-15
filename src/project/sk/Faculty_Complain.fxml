@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="textArea" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="435.0" prefWidth="743.0" style="-fx-background-color: #add8e6;" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.Faculty_ComplainController">
+   <children>
+      <Label layoutX="303.0" layoutY="32.0" text="Complain">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="Complaintextarea" layoutX="447.0" layoutY="118.0" prefHeight="200.0" prefWidth="200.0" promptText="Write here details" />
+      <TextField fx:id="complainID" layoutX="135.0" layoutY="118.0" />
+      <TextField fx:id="complainReason" layoutX="135.0" layoutY="180.0" prefHeight="26.0" prefWidth="237.0" />
+      <Label layoutX="135.0" layoutY="94.0" text="ID" />
+      <Label layoutX="135.0" layoutY="162.0" text="Reason" />
+      <Label layoutX="460.0" layoutY="85.0" text="Write brifly" />
+      <Button fx:id="complainSubmitButton" layoutX="332.0" layoutY="364.0" mnemonicParsing="false" text="Button" />
+      <Button fx:id="logoutButton" layoutX="605.0" layoutY="37.0" mnemonicParsing="false" text="logout" />
+      <Button fx:id="previousButton" layoutX="83.0" layoutY="38.0" mnemonicParsing="false" text="Previous" />
+      <Button fx:id="logoutButton1" layoutX="605.0" layoutY="37.0" mnemonicParsing="false" text="logout" />
+      <Button fx:id="logoutButton2" layoutX="605.0" layoutY="37.0" mnemonicParsing="false" text="logout" />
+   </children>
+</AnchorPane>

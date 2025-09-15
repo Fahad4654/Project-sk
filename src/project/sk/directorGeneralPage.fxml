@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #add8e6;" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.DirectorGeneralPageController">
+   <children>
+      <Label layoutX="248.0" layoutY="38.0" text="Director General">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Button fx:id="makeEventCalenderButton" layoutX="41.0" layoutY="108.0" mnemonicParsing="false" onAction="#makeEventCalenderOnClickButton" text="Make Event Calender" />
+      <Button fx:id="setMeetingButton" layoutX="230.0" layoutY="108.0" mnemonicParsing="false" onAction="#setMeetingOnClickButton" text="Set Meeting" />
+      <Button fx:id="appointCandidate" layoutX="376.0" layoutY="108.0" mnemonicParsing="false" onAction="#appointCandidateOnClickButton" text="Appoint Candidate" />
+      <Button fx:id="publishData" layoutX="41.0" layoutY="200.0" mnemonicParsing="false" onAction="#publishDataOnClickButton" text="Termination" />
+      <Button fx:id="viewNoticeButton" layoutX="224.0" layoutY="200.0" mnemonicParsing="false" onAction="#viewNoticeButton" text="View Upcoming Event" />
+      <Button fx:id="leaveApplicationButton" layoutX="154.0" layoutY="286.0" mnemonicParsing="false" onAction="#makeEventCalenderOnClickButton" text="View Application" />
+      <Button fx:id="superviseStudentsButton" layoutX="358.0" layoutY="286.0" mnemonicParsing="false" onAction="#superviseStudentsOnclickButton" text="Create &amp; View Notice" />
+      <Button fx:id="viewNoticeButton" layoutX="383.0" layoutY="200.0" mnemonicParsing="false" onAction="#viewNoticeOnclickButtton" text="Create Job Circular" />
+   </children>
+</AnchorPane>

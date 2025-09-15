@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="465.0" prefWidth="598.0" style="-fx-background-color: #0E4C92;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="registrarmainpage.FXMLDocumentController">
+   <children>
+      <Button fx:id="createAccountButton" layoutX="249.0" layoutY="346.0" mnemonicParsing="false" onAction="#createAccountOnClickButon" style="-fx-background-color: MEDIUMAQUAMARINE;" text="Create Account" />
+      <Label layoutX="217.0" layoutY="42.0" text="Create Account" textFill="#380606">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="469.0" layoutY="221.0" text="Date Of Birth:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="20.0" layoutY="232.0" text="Gender:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="24.0" layoutY="193.0" text="ID:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="24.0" layoutY="150.0" text="Name:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="selectGenderComboBox" layoutX="90.0" layoutY="229.0" prefWidth="150.0" promptText="Select Gender" style="-fx-background-color: LIGHTSTEELBLUE;" />
+      <DatePicker fx:id="DateOfBirthDatePicker" layoutX="416.0" layoutY="243.0" prefHeight="25.0" prefWidth="149.0" promptText="Birthdate" style="-fx-background-color: LIGHTSTEELBLUE;" />
+      <Button fx:id="previousPageButton" layoutX="16.0" layoutY="17.0" mnemonicParsing="false" onAction="#previousPageOnClickButon" style="-fx-background-color: steelblue;" text="&lt;Previous" />
+      <Button fx:id="logoutButton" layoutX="522.0" layoutY="17.0" mnemonicParsing="false" onAction="#logOutOnClickButon" style="-fx-background-color: orange;" text="LogOut" />
+      <TextField fx:id="nameTextField" layoutX="90.0" layoutY="148.0" promptText="Enter name" style="-fx-background-color: LIGHTSTEELBLUE;" />
+      <TextField fx:id="idTextField" layoutX="90.0" layoutY="190.0" promptText="Enter ID" style="-fx-background-color: LIGHTSTEELBLUE;" />
+      <Label layoutX="323.0" layoutY="150.0" text="User Type:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="userTypeComboBox" layoutX="413.0" layoutY="148.0" prefWidth="150.0" promptText="Select User Type" style="-fx-background-color: LIGHTSTEELBLUE;" />
+      <Label layoutX="310.0" layoutY="192.0" text="Department:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="DepartmentTextField" layoutX="415.0" layoutY="189.0" promptText="Enter Department name" style="-fx-background-color: LIGHTSTEELBLUE;" />
+      <Label layoutX="318.0" layoutY="283.0" text="Contact No:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="contactTextField" layoutX="415.0" layoutY="281.0" promptText="Enter Contact no." style="-fx-background-color: LIGHTSTEELBLUE;" />
+      <Label layoutX="21.0" layoutY="274.0" text="Address:" textFill="#f2efef">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="AddressTextField" layoutX="91.0" layoutY="271.0" promptText="Enter address" style="-fx-background-color: LIGHTSTEELBLUE;" />
+   </children>
+</AnchorPane>

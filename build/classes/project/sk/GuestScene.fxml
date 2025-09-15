@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane fx:id="HODAnchorpanel" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="448.0" prefWidth="607.0" style="-fx-background-color: lightcyan;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.GuestSceneController">
+   <children>
+      <Label fx:id="userLabel" layoutX="29.0" layoutY="45.0" prefHeight="31.0" prefWidth="62.0" text="Guest" textAlignment="CENTER" textFill="#351ec7">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <MenuButton fx:id="noticeMenuButton" layoutX="53.0" layoutY="268.0" mnemonicParsing="false" style="-fx-background-color: cyan;" text="Notices">
+         <items>
+            <MenuItem fx:id="viewNoticeButton" mnemonicParsing="false" onAction="#viewNoticeButtonOnClick" style="-fx-background-color: GOLDENROD;" text="View Notice" />
+         </items>
+      </MenuButton>
+      <MenuButton fx:id="complainMenuButton" layoutX="494.0" layoutY="318.0" mnemonicParsing="false" style="-fx-background-color: cyan;" text="Complain">
+        <items>
+          <MenuItem fx:id="createComplainButton" mnemonicParsing="false" onAction="#createComplainButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Create Complain" />
+        </items>
+      </MenuButton>
+      <Button fx:id="backButton" layoutX="506.0" layoutY="14.0" mnemonicParsing="false" onAction="#backButtonOnClick" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: orangered;" text="Back" />
+      <Button fx:id="aboutButton" layoutX="54.0" layoutY="166.0" mnemonicParsing="false" onAction="#aboutButtonOnClick" style="-fx-background-color: cyan;" text="About" />
+      <Button fx:id="pubAndBooksButton" layoutX="51.0" layoutY="220.0" mnemonicParsing="false" onAction="#pubAndBooksButtonOnClick" style="-fx-background-color: cyan;" text="Publication and Books" />
+      <Button fx:id="bookAudiButton" layoutX="51.0" layoutY="318.0" mnemonicParsing="false" onAction="#bookAudiButtonOnClick" style="-fx-background-color: cyan;" text="Book Auditorium" />
+      <Button fx:id="bookTicketButton" layoutX="488.0" layoutY="166.0" mnemonicParsing="false" onAction="#bookTicketButtonOnClick" style="-fx-background-color: cyan;" text="Book Ticket" />
+      <Button fx:id="applyButton" layoutX="522.0" layoutY="220.0" mnemonicParsing="false" onAction="#applyButtonOnClick" style="-fx-background-color: cyan;" text="Apply" />
+      <Button fx:id="addmissionButton" layoutX="496.0" layoutY="268.0" mnemonicParsing="false" onAction="#addmissionButtonOnClick" style="-fx-background-color: cyan;" text="Addmission" />
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="133.0" layoutY="76.0" prefHeight="38.0" prefWidth="342.0" style="-fx-background-color: lightblue;" text="Welcome to Shilpakala Academy" textAlignment="CENTER" textFill="#272bf5">
+         <font>
+            <Font name="Colonna MT" size="24.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

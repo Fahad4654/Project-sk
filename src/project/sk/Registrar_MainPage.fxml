@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="615.0" prefWidth="846.0" style="-fx-background-color: #0E4C92;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.Registrar_MainPageController">
+   <children>
+      <Label layoutX="376.0" layoutY="60.0" prefHeight="36.0" prefWidth="114.0" text="Registrar" textFill="WHITE">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <MenuButton fx:id="accountsButton" layoutX="72.0" layoutY="129.0" mnemonicParsing="false" text="Accounts">
+        <items>
+          <MenuItem fx:id="createAccountButton" mnemonicParsing="false" onAction="#createAccountOnClickButton" text="Create Account" />
+          <MenuItem fx:id="deleteAccountButton" mnemonicParsing="false" onAction="#deleteAccountOnClickButton" text="Delete Account" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="profileButton" layoutX="248.0" layoutY="129.0" mnemonicParsing="false" text="Profile">
+        <items>
+          <MenuItem fx:id="viewProfileButton" mnemonicParsing="false" onAction="#viewProfileOnClickButton" text="View  Profile" />
+          <MenuItem fx:id="updateProfileButton" mnemonicParsing="false" onAction="#updateProfileOnClickButton" text="Update Profile" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="noticeButton" layoutX="434.0" layoutY="129.0" mnemonicParsing="false" text="Notice">
+        <items>
+          <MenuItem fx:id="postNoticeButton" mnemonicParsing="false" onAction="#postNoticeOnClickButton" text="Post Notice" />
+          <MenuItem fx:id="deleteNoticeButton" mnemonicParsing="false" onAction="#deleteNoticeOnClickButton" text="Delete Notice" />
+            <MenuItem fx:id="editNoticeButton" mnemonicParsing="false" onAction="#editNoticeOnClickButtonButton" text="Edit Notice" />
+            <MenuItem fx:id="viewNoticeButton" mnemonicParsing="false" onAction="#viewNoticeOnClickButton" text="View Notice" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="billsButton" layoutX="641.0" layoutY="129.0" mnemonicParsing="false" text="Bills">
+        <items>
+          <MenuItem fx:id="viewBillButton" mnemonicParsing="false" onAction="#viewBillOnClickButton" text="View Bill" />
+          <MenuItem fx:id="sendBillButton" mnemonicParsing="false" onAction="#sendBillOnClickButton" text="Send Bill" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="studentsGradeButton" layoutX="171.0" layoutY="215.0" mnemonicParsing="false" text="Studnts Grade">
+        <items>
+          <MenuItem fx:id="viewGradesButton" mnemonicParsing="false" onAction="#viewGradeOnClickButton" text="View Grades" />
+          <MenuItem fx:id="generateGradeReportButton" mnemonicParsing="false" onAction="#generateGradeReportOnClickButton" text="Generate Grade Report" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="complaintsButton" layoutX="363.0" layoutY="215.0" mnemonicParsing="false" text="Complaints">
+        <items>
+          <MenuItem fx:id="viewComplaintButton" mnemonicParsing="false" onAction="#viewComplaintOnClickButton" text="View Complaints" />
+          <MenuItem fx:id="createComplaintsButton" mnemonicParsing="false" onAction="#createComplaintsOnClickButton" text="Create Complaints" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="leaveApplicationsButton" layoutX="549.0" layoutY="215.0" mnemonicParsing="false" text="Leave Applications">
+        <items>
+          <MenuItem fx:id="applyForLeaveApplicationButton" mnemonicParsing="false" onAction="#applyForLeaveApplicationOnClickButton" text="Apply For Leave Application" />
+          <MenuItem fx:id="grantLeaveApplicationButton" mnemonicParsing="false" onAction="#grantLeaveApplicationOnClickButton" text="Grant Leave Application" />
+        </items>
+      </MenuButton>
+      <Button fx:id="logOutButton" layoutX="767.0" layoutY="25.0" mnemonicParsing="false" onAction="#logOutOnClickButton" text="LogOut" />
+   </children>
+</AnchorPane>

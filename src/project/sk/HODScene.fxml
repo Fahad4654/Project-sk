@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="HODAnchorpanel" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="448.0" prefWidth="607.0" style="-fx-background-color: LIGHTBLUE;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.sk.HODSceneController">
+   <children>
+      <Label fx:id="userLabel" layoutX="29.0" layoutY="45.0" prefHeight="31.0" prefWidth="150.0" text="Head of Department" textAlignment="CENTER" textFill="#351ec7">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="userID" layoutX="492.0" layoutY="77.0" prefHeight="25.0" prefWidth="100.0" style="-fx-background-color: LAVENDER;" />
+      <MenuButton fx:id="acoountMenuButton" layoutX="29.0" layoutY="202.0" minWidth="74.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: AZURE;" text="Accounts">
+        <items>
+          <MenuItem fx:id="createAccountButton" mnemonicParsing="false" onAction="#createAccountButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Create Account" />
+          <MenuItem fx:id="updateAccountButton" mnemonicParsing="false" onAction="#updateAccountButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Update Account" />
+            <MenuItem fx:id="deleteAccountButton" mnemonicParsing="false" onAction="#deleteAccountButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Delete Account" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="noticeMenuButton" layoutX="29.0" layoutY="249.0" minWidth="74.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: AZURE;" text="Notices">
+         <items>
+            <MenuItem fx:id="viewNoticeButton" mnemonicParsing="false" onAction="#viewNoticeButtonOnClick" style="-fx-background-color: GOLDENROD;" text="View Notice" />
+            <MenuItem fx:id="createNoticeButton" mnemonicParsing="false" onAction="#createNoticeButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Create Notice" />
+            <MenuItem fx:id="updateNoticeButton" mnemonicParsing="false" onAction="#updateNoticeButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Update Notice" />
+            <MenuItem fx:id="deleteNoticeButton" mnemonicParsing="false" onAction="#deleteNoticeButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Delete Notice" />
+         </items>
+      </MenuButton>
+      <Button fx:id="facultySelectionButton" layoutX="28.0" layoutY="291.0" mnemonicParsing="false" onAction="#facultySelectionButtonOnClick" prefHeight="25.0" prefWidth="109.0" style="-fx-background-color: AZURE;" text="Faculty Selection" />
+      <MenuButton fx:id="documentsMenuButton" layoutX="29.0" layoutY="336.0" minWidth="74.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="100.0" style="-fx-background-color: AZURE;" text="Documents">
+         <items>
+            <MenuItem fx:id="createDocumentButton" mnemonicParsing="false" onAction="#createDocumentButton" style="-fx-background-color: GOLDENROD;" text="Create Documents" />
+            <MenuItem fx:id="editDocumentButton" mnemonicParsing="false" onAction="#editDocumentButton" style="-fx-background-color: GOLDENROD;" text="Edit Documents" />
+            <MenuItem fx:id="deleteDocumentButton" mnemonicParsing="false" onAction="#deleteDocumentButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Delete Documents" />
+         </items>
+      </MenuButton>
+      <MenuButton fx:id="reportMenuButton" layoutX="465.0" layoutY="202.0" minWidth="74.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="120.0" style="-fx-background-color: AZURE;" text="Report Overview">
+         <items>
+            <MenuItem fx:id="StudentReportButton" mnemonicParsing="false" onAction="#StudentReportButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Student" />
+            <MenuItem fx:id="facultyReportButton" mnemonicParsing="false" onAction="#facultyReportButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Faculty" />
+         </items>
+      </MenuButton>
+      <MenuButton fx:id="complainMenuButton" layoutX="501.0" layoutY="249.0" mnemonicParsing="false" style="-fx-background-color: AZURE;" text="Complain">
+        <items>
+          <MenuItem fx:id="viewComplainButton" mnemonicParsing="false" onAction="#viewComplainButtonOnClick" style="-fx-background-color: GOLDENROD;" text="View Complain" />
+          <MenuItem fx:id="createComplainButton" mnemonicParsing="false" onAction="#createComplainButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Create Complain" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="courseMenuButton" layoutX="499.0" layoutY="291.0" minWidth="74.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: AZURE;" text="Courses">
+         <items>
+            <MenuItem fx:id="createCoursesButton" mnemonicParsing="false" onAction="#createCoursesButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Create Course" />
+            <MenuItem fx:id="updateCoursesButton" mnemonicParsing="false" onAction="#updateCoursesButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Update Course" />
+            <MenuItem fx:id="deleteCoursesButton" mnemonicParsing="false" onAction="#deleteCoursesButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Delete Course" />
+         </items>
+      </MenuButton>
+      <MenuButton fx:id="leaveAppMenuButton" layoutX="456.0" layoutY="336.0" minWidth="74.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-background-color: AZURE;" text="Leave Application">
+         <items>
+            <MenuItem fx:id="createApplicationButton" mnemonicParsing="false" onAction="#createApplicationButtonOnClick" style="-fx-background-color: GOLDENROD;" text="Create Application" />
+            <MenuItem fx:id="viewApplicationButton" mnemonicParsing="false" onAction="#viewApplicationButtonOnClick" style="-fx-background-color: GOLDENROD;" text="View Application" />
+         </items>
+      </MenuButton>
+      <Button fx:id="logOut" layoutX="506.0" layoutY="14.0" mnemonicParsing="false" onAction="#logOutButtonOnClick" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: LIGHTCORAL;" text="Log out" />
+      <Label fx:id="usernameLabel" layoutX="29.0" layoutY="77.0" prefHeight="25.0" prefWidth="100.0" style="-fx-background-color: LAVENDER;" />
+      <Label fx:id="userDept" layoutX="29.0" layoutY="109.0" prefHeight="25.0" prefWidth="100.0" style="-fx-background-color: LAVENDER;" />
+   </children>
+</AnchorPane>
